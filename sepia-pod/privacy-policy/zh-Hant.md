@@ -58,4 +58,4 @@
 
 ---
 
-[English](./en.md) · [日本語](./ja.md) · [简体中文](./zh-Hans.md)
+[English](./en.md) · [Español](./es.md) · [Français](./fr.md) · [Italiano](./it.md) · [日本語](./ja.md) · [Português](./pt-BR.md) · [简体中文](./zh-Hans.md)
