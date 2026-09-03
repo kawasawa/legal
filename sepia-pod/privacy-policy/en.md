@@ -58,4 +58,4 @@ If you have any questions regarding privacy while using the Application, or have
 
 ---
 
-[Español](./es.md) · [Français](./fr.md) · [Italiano](./it.md) · [日本語](./ja.md) · [Português](./pt-BR.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)
+[Deutsch](./de.md) · [Español](./es.md) · [Français](./fr.md) · [हिन्दी](./hi.md) · [Italiano](./it.md) · [日本語](./ja.md) · [한국어](./ko.md) · [Português](./pt-BR.md) · [Русский](./ru.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)

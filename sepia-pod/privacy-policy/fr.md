@@ -58,4 +58,4 @@ Si vous avez des questions concernant la protection de la vie privée dans le ca
 
 ---
 
-[English](./en.md) · [Español](./es.md) · [Italiano](./it.md) · [日本語](./ja.md) · [Português](./pt-BR.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)
+[Deutsch](./de.md) · [English](./en.md) · [Español](./es.md) · [हिन्दी](./hi.md) · [Italiano](./it.md) · [日本語](./ja.md) · [한국어](./ko.md) · [Português](./pt-BR.md) · [Русский](./ru.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)
