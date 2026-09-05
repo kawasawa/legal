@@ -58,4 +58,4 @@ Nếu bạn có bất kỳ câu hỏi nào về quyền riêng tư khi sử dụ
 
 ---
 
-[Deutsch](./de.md) · [English](./en.md) · [Español](./es.md) · [Français](./fr.md) · [हिन्दी](./hi.md) · [Bahasa Indonesia](./id.md) · [Italiano](./it.md) · [日本語](./ja.md) · [한국어](./ko.md) · [Português](./pt-BR.md) · [Русский](./ru.md) · [ภาษาไทย](./th.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)
+[Deutsch](./de.md) · [English](./en.md) · [Español](./es.md) · [Français](./fr.md) · [हिन्दी](./hi.md) · [Bahasa Indonesia](./id.md) · [Italiano](./it.md) · [日本語](./ja.md) · [한국어](./ko.md) · [Nederlands](./nl.md) · [Polski](./pl.md) · [Português](./pt-BR.md) · [Русский](./ru.md) · [ภาษาไทย](./th.md) · [Türkçe](./tr.md) · [Українська](./uk.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)

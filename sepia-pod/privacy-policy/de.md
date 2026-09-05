@@ -58,4 +58,4 @@ Wenn Sie Fragen zum Datenschutz bei der Nutzung der Anwendung haben oder Fragen 
 
 ---
 
-[English](./en.md) · [Español](./es.md) · [Français](./fr.md) · [हिन्दी](./hi.md) · [Bahasa Indonesia](./id.md) · [Italiano](./it.md) · [日本語](./ja.md) · [한국어](./ko.md) · [Português](./pt-BR.md) · [Русский](./ru.md) · [ภาษาไทย](./th.md) · [Tiếng Việt](./vi.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)
+[English](./en.md) · [Español](./es.md) · [Français](./fr.md) · [हिन्दी](./hi.md) · [Bahasa Indonesia](./id.md) · [Italiano](./it.md) · [日本語](./ja.md) · [한국어](./ko.md) · [Nederlands](./nl.md) · [Polski](./pl.md) · [Português](./pt-BR.md) · [Русский](./ru.md) · [ภาษาไทย](./th.md) · [Türkçe](./tr.md) · [Українська](./uk.md) · [Tiếng Việt](./vi.md) · [简体中文](./zh-Hans.md) · [繁體中文](./zh-Hant.md)
